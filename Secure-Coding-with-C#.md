@@ -1,4 +1,4 @@
-## Design by Contract and Devensive Programming
+## Design by Contract and Defensive Programming
 
 * [Debug.Assert](https://msdn.microsoft.com/de-de/library/ttcc4x86.aspx)
 * [M$ CodeContracts](https://msdn.microsoft.com/de-de/library/dd264808(v=vs.110).aspx)
