@@ -3,8 +3,9 @@
 * [Debug.Assert](https://msdn.microsoft.com/de-de/library/ttcc4x86.aspx)
 * [M$ CodeContracts](https://msdn.microsoft.com/de-de/library/dd264808(v=vs.110).aspx)
 * [CodeContracts](https://github.com/Microsoft/CodeContracts) - Source code for the CodeContracts tools for .NET
-* [C# 7.0 Proposal: Method Contracts #119](https://github.com/dotnet/roslyn/issues/119)
-* [C# Champion "Method Contracts" #105](https://github.com/dotnet/csharplang/issues/105)
+* [New Features in C# 7.0](https://msdn.microsoft.com/de-de/library/dd264808(v=vs.110).aspx) - Missing in C# 7.0?
+  * [C# 7.0 Proposal: Method Contracts #119](https://github.com/dotnet/roslyn/issues/119)
+  * [C# Champion "Method Contracts" #105](https://github.com/dotnet/csharplang/issues/105)
 
 ## Cryptography
 
