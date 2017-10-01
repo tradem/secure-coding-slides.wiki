@@ -13,17 +13,28 @@
 * [libsodium-net](https://github.com/adamcaudill/libsodium-net) - libsodium for .NET - A secure cryptographic library
 * [Pkcs11Interop](https://github.com/Pkcs11Interop/Pkcs11Interop) - Managed .NET wrapper for unmanaged PKCS#11 libraries that provide access to the cryptographic hardware
 * [SecurityDriven.Inferno](https://github.com/sdrapkin/SecurityDriven.Inferno) - .NET crypto library. Professionally audited.
+* [Authenticated Encryption](https://www.codeproject.com/Articles/34380/Authenticated-Encryption)
+* [Encrypt and decrypt a string](https://stackoverflow.com/questions/202011/encrypt-and-decrypt-a-string)
 
 ### Hashing
 
 * [BLAKE2](https://github.com/BLAKE2/BLAKE2)
 * [System.Security.Cryptography where is sha3?](https://social.msdn.microsoft.com/Forums/vstudio/en-US/21005747-2183-4b47-950b-805ae0eccdf6/systemsecuritycryptography-where-is-sha3?forum=vbgeneral)
 * [Fork of HashLib project](https://github.com/bonesoul/HashLib)
+* [Fork of http://bcrypt.codeplex.com/](https://github.com/martinsteel/Bcrypt.NET)
+* [A .NET implementation of scrypt password hash algorithm.](https://github.com/viniciuschiele/Scrypt)
 
 ### Key Derivation Function (KDF)
 
 * [C#/.NET binding for the Argon2 password hash)(https://github.com/alipha/csharp-argon2)
 * [Fully managed .Net Core implementation of Argon2](https://github.com/mheyman/Isopoh.Cryptography.Argon2)
+
+### What is Homomorphic Encryption, and Why Should I Care?
+
+* [What is Homomorphic Encryption, and Why Should I Care?](https://community.embarcadero.com/blogs/entry/what-is-homomorphic-encryption-and-why-should-i-care-38566)
+* [A Math Primer for Gentry's Fully Homomorphic Encryption](https://community.embarcadero.com/blogs/entry/a-math-primer-for-gentrys-fully-homomorphic-encryption-38577)
+* [Fully homomorphic encryption schemes](http://cryptowiki.net/index.php?title=Fully_homomorphic_encryption_schemes)
+* [Homomorphic Encryption is Cool, and You Should NOT Use It](https://info.townsendsecurity.com/bid/72771/Homomorphic-Encryption-is-Cool-and-You-Should-NOT-Use-It)
 
 ## Robustness
 
