@@ -29,7 +29,7 @@
 * [C#/.NET binding for the Argon2 password hash)(https://github.com/alipha/csharp-argon2)
 * [Fully managed .Net Core implementation of Argon2](https://github.com/mheyman/Isopoh.Cryptography.Argon2)
 
-### What is Homomorphic Encryption, and Why Should I Care?
+### Homomorphic Encryption
 
 * [What is Homomorphic Encryption, and Why Should I Care?](https://community.embarcadero.com/blogs/entry/what-is-homomorphic-encryption-and-why-should-i-care-38566)
 * [A Math Primer for Gentry's Fully Homomorphic Encryption](https://community.embarcadero.com/blogs/entry/a-math-primer-for-gentrys-fully-homomorphic-encryption-38577)
