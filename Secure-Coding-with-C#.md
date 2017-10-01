@@ -14,6 +14,17 @@
 * [Pkcs11Interop](https://github.com/Pkcs11Interop/Pkcs11Interop) - Managed .NET wrapper for unmanaged PKCS#11 libraries that provide access to the cryptographic hardware
 * [SecurityDriven.Inferno](https://github.com/sdrapkin/SecurityDriven.Inferno) - .NET crypto library. Professionally audited.
 
+### Hashing
+
+* [BLAKE2](https://github.com/BLAKE2/BLAKE2)
+* [System.Security.Cryptography where is sha3?](https://social.msdn.microsoft.com/Forums/vstudio/en-US/21005747-2183-4b47-950b-805ae0eccdf6/systemsecuritycryptography-where-is-sha3?forum=vbgeneral)
+* [Fork of HashLib project](https://github.com/bonesoul/HashLib)
+
+### Key Derivation Function (KDF)
+
+* [C#/.NET binding for the Argon2 password hash)(https://github.com/alipha/csharp-argon2)
+* [Fully managed .Net Core implementation of Argon2](https://github.com/mheyman/Isopoh.Cryptography.Argon2)
+
 ## Robustness
 
 * [Polly](https://github.com/App-vNext/Polly) - Express transient-exception-handling and resilience policies such as Retry, Wait-and-Retry, Circuit Breaker, and Bulkhead Isolation in a fluent manner. Fully thread-safe and full async support.  (4.0 / 4.5 / .Net Core / .Net Standard / Xamarin).
@@ -21,7 +32,8 @@
 * [Rx.NET](https://github.com/Reactive-Extensions/Rx.NET) - The Reactive Extensions (Rx) is a library for composing asynchronous and event-based programs using observable sequences and LINQ-style query operators
 
 
-## Testing
+## Secure Coding
 
-TODO
-
+* [Secure Coding Guidelines](https://msdn.microsoft.com/en-us/library/d55zzx87(v=vs.90).aspx)
+* [Secure coding in C#](https://de.slideshare.net/SiddharthBezalwar/secure-coding-in-c)
+* [.NET Secure Memory Structures](https://stackoverflow.com/questions/1166952/net-secure-memory-structures)
