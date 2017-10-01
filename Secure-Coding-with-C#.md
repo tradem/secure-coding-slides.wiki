@@ -16,7 +16,7 @@
 * [Authenticated Encryption](https://www.codeproject.com/Articles/34380/Authenticated-Encryption)
 * [Encrypt and decrypt a string](https://stackoverflow.com/questions/202011/encrypt-and-decrypt-a-string)
 
-## Cryptopals
+### Cryptopals
 
 * Set 1: No. 7 [AES in ECB mode](http://cryptopals.com/sets/1/challenges/7)
 * [Cryptopals solutions in C#](https://github.com/defrobo/cryptopals)
