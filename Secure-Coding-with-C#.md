@@ -50,6 +50,12 @@
 * [SslStream-Klasse](https://msdn.microsoft.com/de-de/library/system.net.security.sslstream(v=vs.110).aspx)
 * [SslProtocols-Enumeration](https://msdn.microsoft.com/de-de/library/system.security.authentication.sslprotocols(v=vs.110).aspx)
 * [C# SSL Socket Server and Client - multiple clients](https://www.youtube.com/watch?v=DPO3yohpElk)
+* [TLS 1.2 and .NET Support: How to Avoid Connection Errors](http://blogs.perficient.com/microsoft/2016/04/tsl-1-2-and-net-support/)
+* [How to: Use Transport Security and Message Credentials](https://docs.microsoft.com/en-us/dotnet/framework/wcf/feature-details/how-to-use-transport-security-and-message-credentials)
+* [C# wrapper for the popular OpenSSL libraries](https://github.com/openssl-net/openssl-net)
+* [SSH.NET is a Secure Shell (SSH) library for .NET, optimized for parallelism.](https://github.com/sshnet/SSH.NET)
+* [Fork of SharpSSH(https://github.com/jbogard/SharpSSH)
+* [How to enable server side SSL for gRPC?](https://stackoverflow.com/questions/37714558/how-to-enable-server-side-ssl-for-grpc)-> [grcp in C#](https://grpc.io/docs/quickstart/csharp.html)
 
 
 ## Robustness
