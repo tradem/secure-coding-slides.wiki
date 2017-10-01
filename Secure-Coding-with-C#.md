@@ -15,6 +15,7 @@
 * [SecurityDriven.Inferno](https://github.com/sdrapkin/SecurityDriven.Inferno) - .NET crypto library. Professionally audited.
 * [Authenticated Encryption](https://www.codeproject.com/Articles/34380/Authenticated-Encryption)
 * [Encrypt and decrypt a string](https://stackoverflow.com/questions/202011/encrypt-and-decrypt-a-string)
+* [KeePass2.x/KeePassLib/](https://github.com/dlech/KeePass2.x/tree/VS2017/KeePassLib)
 
 ### Cryptopals
 
