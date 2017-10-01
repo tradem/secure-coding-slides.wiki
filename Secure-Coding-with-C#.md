@@ -54,7 +54,7 @@
 * [How to: Use Transport Security and Message Credentials](https://docs.microsoft.com/en-us/dotnet/framework/wcf/feature-details/how-to-use-transport-security-and-message-credentials)
 * [C# wrapper for the popular OpenSSL libraries](https://github.com/openssl-net/openssl-net)
 * [SSH.NET is a Secure Shell (SSH) library for .NET, optimized for parallelism.](https://github.com/sshnet/SSH.NET)
-* [Fork of SharpSSH(https://github.com/jbogard/SharpSSH)
+* [Fork of SharpSSH](https://github.com/jbogard/SharpSSH)
 * [How to enable server side SSL for gRPC?](https://stackoverflow.com/questions/37714558/how-to-enable-server-side-ssl-for-grpc)-> [grcp in C#](https://grpc.io/docs/quickstart/csharp.html)
 
 
