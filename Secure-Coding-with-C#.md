@@ -58,7 +58,7 @@
 * [SSH.NET is a Secure Shell (SSH) library for .NET, optimized for parallelism.](https://github.com/sshnet/SSH.NET)
 * [Fork of SharpSSH](https://github.com/jbogard/SharpSSH)
 * [How to enable server side SSL for gRPC?](https://stackoverflow.com/questions/37714558/how-to-enable-server-side-ssl-for-grpc)-> [grcp in C#](https://grpc.io/docs/quickstart/csharp.html)
-
+* [http://noiseprotocol.org/](http://noiseprotocol.org/)
 
 ## Robustness
 
