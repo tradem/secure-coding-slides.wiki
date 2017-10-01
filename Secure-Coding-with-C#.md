@@ -25,6 +25,7 @@
 ### Key Derivation Function (KDF)
 
 * [ECDiffieHellmanCng-Klasse](https://msdn.microsoft.com/de-de/library/system.security.cryptography.ecdiffiehellmancng(v=vs.110).aspx)
+* [ECDH with Bouncy Castle](https://stackoverflow.com/questions/39648807/ecdh-with-bouncy-castle
 * [C#/.NET binding for the Argon2 password hash](https://github.com/alipha/csharp-argon2)
 * [Fully managed .Net Core implementation of Argon2](https://github.com/mheyman/Isopoh.Cryptography.Argon2)
 * [Fork of http://bcrypt.codeplex.com/](https://github.com/martinsteel/Bcrypt.NET)
