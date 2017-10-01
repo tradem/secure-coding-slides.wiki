@@ -35,6 +35,7 @@
 * [Hash It Right: Implementing PBKDF2 in .NET](https://lockmedown.com/hash-right-implementing-pbkdf2-net/)
 * [C#/.NET binding for the Argon2 password hash](https://github.com/alipha/csharp-argon2)
 * [Fully managed .Net Core implementation of Argon2](https://github.com/mheyman/Isopoh.Cryptography.Argon2)
+* [Argon2Kdf-Klasse](https://github.com/dlech/KeePass2.x/blob/VS2017/KeePassLib/Cryptography/KeyDerivation/Argon2Kdf.cs) for KDBX 4 Keepass Database format
 * [Fork of http://bcrypt.codeplex.com/](https://github.com/martinsteel/Bcrypt.NET)
 * [A .NET implementation of scrypt password hash algorithm.](https://github.com/viniciuschiele/Scrypt)
 
