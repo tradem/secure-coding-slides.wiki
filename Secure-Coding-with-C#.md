@@ -26,7 +26,7 @@
 
 ### Key Derivation Function (KDF)
 
-* [C#/.NET binding for the Argon2 password hash)(https://github.com/alipha/csharp-argon2)
+* [C#/.NET binding for the Argon2 password hash](https://github.com/alipha/csharp-argon2)
 * [Fully managed .Net Core implementation of Argon2](https://github.com/mheyman/Isopoh.Cryptography.Argon2)
 
 ### Homomorphic Encryption
