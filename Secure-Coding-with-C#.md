@@ -21,13 +21,14 @@
 * [BLAKE2](https://github.com/BLAKE2/BLAKE2)
 * [System.Security.Cryptography where is sha3?](https://social.msdn.microsoft.com/Forums/vstudio/en-US/21005747-2183-4b47-950b-805ae0eccdf6/systemsecuritycryptography-where-is-sha3?forum=vbgeneral)
 * [Fork of HashLib project](https://github.com/bonesoul/HashLib)
-* [Fork of http://bcrypt.codeplex.com/](https://github.com/martinsteel/Bcrypt.NET)
-* [A .NET implementation of scrypt password hash algorithm.](https://github.com/viniciuschiele/Scrypt)
 
 ### Key Derivation Function (KDF)
 
+* [ECDiffieHellmanCng-Klasse](https://msdn.microsoft.com/de-de/library/system.security.cryptography.ecdiffiehellmancng(v=vs.110).aspx)
 * [C#/.NET binding for the Argon2 password hash](https://github.com/alipha/csharp-argon2)
 * [Fully managed .Net Core implementation of Argon2](https://github.com/mheyman/Isopoh.Cryptography.Argon2)
+* [Fork of http://bcrypt.codeplex.com/](https://github.com/martinsteel/Bcrypt.NET)
+* [A .NET implementation of scrypt password hash algorithm.](https://github.com/viniciuschiele/Scrypt)
 
 ### Homomorphic Encryption
 
