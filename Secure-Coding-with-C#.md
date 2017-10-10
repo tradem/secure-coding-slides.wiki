@@ -1,3 +1,7 @@
+## General
+
+* [.Net Security Cheat Sheet](https://www.owasp.org/index.php/.NET_Security_Cheat_Sheet)
+
 ## Design by Contract and Defensive Programming
 
 * [Debug.Assert](https://msdn.microsoft.com/de-de/library/ttcc4x86.aspx)
