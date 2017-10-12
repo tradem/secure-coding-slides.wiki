@@ -15,16 +15,21 @@ TODO
 
 ## Cryptography
 
-* [How to choose an AES encryption mode (CBC ECB CTR OCB CFB)?](https://stackoverflow.com/questions/1220751/how-to-choose-an-aes-encryption-mode-cbc-ecb-ctr-ocb-cfb)
-* [awesome-cryptography](https://github.com/sobolevn/awesome-cryptography/blob/master/README.md#rust)
 * [What crypto library do y'all use?](https://www.reddit.com/r/rust/comments/4d8hxm/what_crypto_library_do_yall_use/)
+* [awesome-rust: cryptography](https://github.com/rust-unofficial/awesome-rust#cryptography)
+* [awesome-cryptography](https://github.com/sobolevn/awesome-cryptography/blob/master/README.md#rust)
+* [How to choose an AES encryption mode (CBC ECB CTR OCB CFB)?](https://stackoverflow.com/questions/1220751/how-to-choose-an-aes-encryption-mode-cbc-ecb-ctr-ocb-cfb)
 * [rust-crypto](https://github.com/DaGenix/rust-crypto)
 * [Day 21 - rust-crypto](http://zsiciarz.github.io/24daysofrust/book/vol1/day21.html)
+* [Cryptography Crates](https://crates.io/categories/cryptography)
+* [cipher-crypt](https://github.com/arosspope/cipher-crypt) ;-)
+
+### Authenficated Encryption and File/Disk-Encryption
+
 * [Encrypting file with asymmetric encryption](https://www.reddit.com/r/rust/comments/3qvmma/encrypting_file_with_asymmetric_encryption/)
 * [OCB-AES authenticryption for Rust](https://www.reddit.com/r/rust/comments/2to0i3/ocbaes_authenticryption_for_rust/)
 * [Miscreant](https://github.com/miscreant/miscreant)
-* [cipher-crypt](https://github.com/arosspope/cipher-crypt) ;-)
-* [Cryptography Crates](https://crates.io/categories/cryptography)
+
 
 ### Cryptopals
 
@@ -49,6 +54,7 @@ TODO
 
 ## Transport Security 
 
+* [OpenSSL bindings for Rust](https://github.com/rust-unofficial/awesome-rust#cryptography)
 * [Would Rust have prevented Heartbleed? Another look](https://tonyarcieri.com/would-rust-have-prevented-heartbleed-another-look)
 * [http://noiseprotocol.org/](http://noiseprotocol.org/)
 
