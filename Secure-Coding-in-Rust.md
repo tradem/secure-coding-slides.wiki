@@ -23,6 +23,8 @@
 * [How to choose an AES encryption mode (CBC ECB CTR OCB CFB)?](https://stackoverflow.com/questions/1220751/how-to-choose-an-aes-encryption-mode-cbc-ecb-ctr-ocb-cfb)
 * [rust-crypto](https://github.com/DaGenix/rust-crypto)
 * [Day 21 - rust-crypto](http://zsiciarz.github.io/24daysofrust/book/vol1/day21.html)
+* [x25519-dalek](https://github.com/isislovecruft/x25519-dalek)  X25519 elliptic curve Diffie-Hellman key exchange in pure-Rust, using curve25519-dalek.
+* [Rust crypto: Diffie-Hellman](https://users.rust-lang.org/t/rust-crypto-diffie-hellman/4470/11) 
 * [Cryptography Crates](https://crates.io/categories/cryptography)
 * [cipher-crypt](https://github.com/arosspope/cipher-crypt) ;-)
 
