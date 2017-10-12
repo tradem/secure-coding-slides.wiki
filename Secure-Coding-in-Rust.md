@@ -59,7 +59,7 @@
 * [Cipherli.st](https://cipherli.st/) - Strong Ciphers for Apache, nginx and Lighttpd
 * [OpenSSL bindings for Rust](https://github.com/rust-unofficial/awesome-rust#cryptography)
 * [Would Rust have prevented Heartbleed? Another look](https://tonyarcieri.com/would-rust-have-prevented-heartbleed-another-look)
-* [http://noiseprotocol.org/](http://noiseprotocol.org/)
+* [Noise Protocol](http://noiseprotocol.org/)
 
 ## Secure Coding
 
