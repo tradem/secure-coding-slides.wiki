@@ -12,6 +12,7 @@
 ## Design by Contract and Defensive Programming
 
 * [LibHoare](https://github.com/nrc/libhoare)
+* [error-chain](https://github.com/briansmith/ring/blob/master/tests/aead_tests.rs)
 
 ## Cryptography
 
