@@ -36,7 +36,9 @@
 ### Cryptopals
 
 * Set 1: No. 7 [AES in ECB mode](http://cryptopals.com/sets/1/challenges/7)
-* xxx
+* Set 1: No. 8 [Detect AES in ECB mode](https://www.cryptopals.com/sets/1/challenges/8)
+* [dguenther/cryptopals-rust](https://github.com/dguenther/cryptopals-rust/tree/master/src/set1)
+
 
 ### Hashing
 
