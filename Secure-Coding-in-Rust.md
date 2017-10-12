@@ -36,7 +36,7 @@
 ### Cryptopals
 
 * Set 1: No. 7 [AES in ECB mode](http://cryptopals.com/sets/1/challenges/7)
-* 
+* xxx
 
 ### Hashing
 
@@ -56,6 +56,7 @@
 
 ## Transport Security 
 
+* [Cipherli.st](https://cipherli.st/) - Strong Ciphers for Apache, nginx and Lighttpd
 * [OpenSSL bindings for Rust](https://github.com/rust-unofficial/awesome-rust#cryptography)
 * [Would Rust have prevented Heartbleed? Another look](https://tonyarcieri.com/would-rust-have-prevented-heartbleed-another-look)
 * [http://noiseprotocol.org/](http://noiseprotocol.org/)
