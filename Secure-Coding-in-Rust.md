@@ -11,7 +11,7 @@
 
 ## Design by Contract and Defensive Programming
 
-TODO
+* [LibHoare](https://github.com/nrc/libhoare)
 
 ## Cryptography
 
