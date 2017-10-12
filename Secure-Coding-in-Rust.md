@@ -1,5 +1,6 @@
 ## General
 
+* [Crypto 101](https://www.crypto101.io/)
 * [How Rust Compares to Other Programming Languages](https://thenewstack.io/safer-future-rust/)
 * Tony Arcieri: [Thoughts on Rust Cryptography](https://speakerdeck.com/tarcieri/thoughts-on-rust-cryptography) - [Video](https://air.mozilla.org/bay-area-rust-meetup-december-2014/)
 * [Being Boring: A Survivor's Guide to Ruby Cryptography](https://speakerdeck.com/tarcieri/being-boring-a-survivors-guide-to-ruby-cryptography)
